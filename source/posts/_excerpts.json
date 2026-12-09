@@ -1,0 +1,31 @@
+{
+ "open-source-tools": [
+  "We have a particular love of open-source tools. They’re generally enjoyable to work with, they’re built on a knowledge-sharing ethos, and our developers can take everything they learn about them and go on to use that expertise elsewhere."
+ ],
+ "hackathon": [
+  "The first Unai hackathon and the extraordinary results!"
+ ],
+ "why-relationships-should-be-at-the-heart-of-data-science": [
+  "Given that we’re data scientists, you might think that engineering or algorithmic or logic lies at the heart of what we do. But while those are all important components, they’re simply tools for the job.",
+  "Over the years, we’ve learned that data science is a creative process - and the magic that makes it work - the linchpin we place at the heart of everything we do - are relationships."
+ ],
+ "art-or-science-data": [
+  "Most people, when they hear the words ‘data science’, imagine a field that draws entirely on the far left side of the brain. A world of input and output, algorithms and calculation that provides you with the hard analysis you need to make objective decisions.",
+  "It’s a well-intentioned but misleading perspective.",
+  "The truth is, data science is multifaceted. It’s investigative work, it’s innovative, and it’s an evolving field - one where technology, methodology and problem solving collide.",
+  "And fundamentally, at its heart, data science is a creative process."
+ ],
+ "5-ways-to-commercialise-your-data": [
+  "Ultimately, to make the most of your data, you want to commercialise it. For the record, we’re not talking about selling user data to other companies here. This is about using the information you have to make better decisions - for your customers, in your operations and in your strategy.",
+  "So let’s break that down."
+ ],
+ "outsourcing-data-projects-5-common-mistakes-to-avoid": [
+  "You want to make your data projects count. There’s no point wasting time and resources when there are simple ways to make the most of the process. But before we jump into what you shouldn’t do when outsourcing a data project, first let’s take a step back and look at a project that ran like a dream for one of our clients."
+ ],
+ "what-life-sciences-can-learn-about-data-from-financial-services": [
+  "On the surface, life sciences and financial services have little in common. But when it comes to the consequences of AI and decision engines, there’s more than a little overlap."
+ ],
+ "unai-joins-pathlake-consortium": [
+  "Software engineering consultancy Unai to provide expertise in collecting, processing and storing clinical data from pathology laboratories."
+ ]
+}

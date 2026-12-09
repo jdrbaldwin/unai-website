@@ -3,161 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Unai | Software Engineering, Consultancy &amp; AI Proposition Development</title>
-  <meta name="description" content="Unai provides software engineering, consultancy and AI proposition development.">
+  <title>UNAI</title>
+  <meta name="description" content="Unai is a bespoke software consultancy focused on taking complex problems involving enormous datasets and creating clarity and insights.">
   <link rel="canonical" href="https://www.unai.com/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UNAI">
   <meta property="og:url" content="https://www.unai.com/">
-  <meta property="og:title" content="Unai">
-  <meta property="og:description" content="Software engineering, consultancy and AI proposition development.">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <style>
-    :root {
-      --bg: #ffffff;
-      --ink: #111111;
-      --muted: #6b6b6b;
-      --line: #e4e4e4;
-      --gutter: max(16px, 5vw);
-      color-scheme: light dark;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0d0d0d;
-        --ink: #f2f2f2;
-        --muted: #9a9a9a;
-        --line: #2a2a2a;
-      }
-      .brand img { filter: invert(1); }
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      display: flex;
-      flex-direction: column;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 1rem;
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap {
-      width: 100%;
-      max-width: 1120px;
-      margin: 0 auto;
-      padding-inline: var(--gutter);
-    }
-    a { color: inherit; }
-    a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 2px; }
-
-    /* Header */
-    .top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-block: 28px;
-    }
-    .brand { display: inline-flex; line-height: 0; }
-    .brand img { width: 112px; height: auto; }
-    .top-link {
-      font-size: 0.9375rem;
-      text-decoration: none;
-      color: var(--muted);
-      transition: color .15s ease;
-    }
-    .top-link:hover { color: var(--ink); }
-
-    /* Hero */
-    main {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding-block: clamp(48px, 10vh, 120px);
-    }
-    .label {
-      margin: 0 0 20px;
-      font-size: 0.8125rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-    h1 {
-      margin: 0;
-      font-size: clamp(2.25rem, 7.2vw, 5.25rem);
-      font-weight: 600;
-      line-height: 1.04;
-      letter-spacing: -0.035em;
-      text-wrap: balance;
-    }
-    h1 span { display: block; }
-    h1 span + span { margin-top: 0.06em; }
-
-    .contact {
-      margin-top: clamp(48px, 9vh, 96px);
-      padding-top: 28px;
-      border-top: 1px solid var(--line);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 8px 32px;
-    }
-    .contact .label { margin: 0; }
-    .email {
-      font-size: clamp(1.125rem, 2.4vw, 1.5rem);
-      font-weight: 500;
-      text-decoration: none;
-      background-image: linear-gradient(currentColor, currentColor);
-      background-size: 100% 1px;
-      background-position: 0 100%;
-      background-repeat: no-repeat;
-      padding-bottom: 2px;
-      overflow-wrap: anywhere;
-    }
-    .email:hover { background-size: 100% 2px; }
-
-    /* Footer */
-    footer {
-      padding-block: 28px;
-      font-size: 0.875rem;
-      color: var(--muted);
-    }
-  </style>
+  <meta property="og:title" content="UNAI">
+  <meta property="og:description" content="Unai is a bespoke software consultancy focused on taking complex problems involving enormous datasets and creating clarity and insights.">
+  <meta property="og:image" content="https://www.unai.com/assets/img/hero-seedling.jpg">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/urbanist-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="/assets/site.js" defer></script>
 </head>
-<body>
-  <header class="wrap top">
-    <a class="brand" href="/" aria-label="Unai home">
-      <img src="assets/unai-logo.png" alt="Unai" width="164" height="58">
-    </a>
-    <a class="top-link" href="mailto:james.baldwin@unai.com">Contact</a>
-  </header>
+<body class="page-home">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-logo" href="/" aria-label="Unai home"><img src="/assets/img/unai-logo-white.png" alt="Unai" width="109" height="36"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="site-nav__list">
+        <li class="site-nav__folder">
+          <a class="site-nav__folder-title" href="/how-we-work/">Company</a>
+          <ul class="site-nav__sub"><li><a href="/how-we-work/">How we Work</a></li><li><a href="/news-blog/">Blog</a></li><li><a href="/work-with-us/">Work with us</a></li></ul>
+        </li>
+        <li><a class="site-nav__button" href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <p class="hero__text">Because trustworthy decisions<br>are driven by trusted data</p>
+</section>
 
-  <main class="wrap">
-    <p class="label">What we do</p>
-    <h1>
-      <span>Software Engineering</span>
-      <span>Consultancy</span>
-      <span>AI Proposition Development</span>
-    </h1>
+<section class="section intro">
+  <h2 class="section__title">We are Unai</h2>
+  <p>Our mission is to accelerate the positive impact that technology and data can have on business, science and society.</p>
+  <p>We do this by providing Data Engineering, Software Engineering and Data Science capabilities to support organisations driving real change. We specialise in domains where data are complex or heavily regulated.</p>
+  <p>Our offerings are shaped by our belief that good data can drive excellence in operations, decision-making and outcomes everywhere.</p>
+</section>
 
-    <div class="contact">
-      <p class="label">Get in touch</p>
-      <a class="email" href="mailto:james.baldwin@unai.com">james.baldwin@unai.com</a>
-    </div>
-  </main>
+<section class="section sectors" aria-labelledby="sectors-title">
+  <h2 class="section__title" id="sectors-title">Sector Spotlights</h2>
+  <ul class="sectors__grid">
+    <li class="sector">
+      <img src="/assets/img/sector-healthcare.jpg" alt="Wooden blocks stacked into a pyramid, each printed with a healthcare symbol" width="900" height="600" loading="lazy">
+      <h3 class="sector__title">Healthcare Technology</h3>
+      <p>Achieve full integrity and full control of your clinical data.</p>
+    </li>
+    <li class="sector">
+      <img src="/assets/img/sector-financial-services.jpg" alt="A seedling growing from a glass jar of coins" width="900" height="600" loading="lazy">
+      <h3 class="sector__title">Financial Services</h3>
+      <p>Data processes you can trust.</p>
+    </li>
+    <li class="sector">
+      <img src="/assets/img/sector-consumer-retail.jpg" alt="Crowds of shoppers moving through a busy station concourse" width="900" height="603" loading="lazy">
+      <h3 class="sector__title">Consumer and Retail</h3>
+      <p>Customer Intelligence solutions for smart growth.</p>
+    </li>
+  </ul>
+</section>
 
-  <footer class="wrap">
-    &copy; <span id="year">2026</span> Unai
-  </footer>
+<section class="section dna" aria-labelledby="dna-title">
+  <h2 class="section__title" id="dna-title">Our DNA - you are in good hands</h2>
+  <ul class="dna__grid">
+    <li class="dna__item">
+      <img src="/assets/img/icon-expert.png" alt="" width="150" height="150" loading="lazy">
+      <h3 class="dna__title">Expert</h3>
+      <p>Our work is our craft. We are a focused company and aim to be the best at what we do.</p>
+    </li>
+    <li class="dna__item">
+      <img src="/assets/img/icon-attentive.png" alt="" width="150" height="150" loading="lazy">
+      <h3 class="dna__title">Attentive</h3>
+      <p>We commit to listening to what you need, what you know and how you feel.</p>
+    </li>
+    <li class="dna__item">
+      <img src="/assets/img/icon-pioneering.png" alt="" width="150" height="150" loading="lazy">
+      <h3 class="dna__title">Pioneering</h3>
+      <p>We commit to bringing the latest developments in technology and practice to your organisation.</p>
+    </li>
+    <li class="dna__item">
+      <img src="/assets/img/icon-trustworthy.png" alt="" width="150" height="150" loading="lazy">
+      <h3 class="dna__title">Trustworthy</h3>
+      <p>We build long term relationships, relationships based on mutual respect, honesty and maturity.</p>
+    </li>
+    <li class="dna__item">
+      <img src="/assets/img/icon-evolutionary.png" alt="" width="150" height="150" loading="lazy">
+      <h3 class="dna__title">Evolutionary</h3>
+      <p>Every challenge is different. We commit to improving our service with every project we undertake.</p>
+    </li>
+  </ul>
+  <p class="dna__closing">These values are not simply aspirational, they are our core DNA; we live by them today, we have a proven track record of delivering to them and they will be part of who we are tomorrow.</p>
+</section>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</main>
+<footer class="site-footer">
+  <p class="site-footer__line">Unai Limited, Bristol, UK <span aria-hidden="true">&middot;</span> <a href="mailto:james.baldwin@unai.com">james.baldwin@unai.com</a></p>
+  <a class="site-footer__logo" href="/"><img src="/assets/img/unai-logo-white.png" alt="Unai" width="145" height="48" loading="lazy"></a>
+  <p class="site-footer__links"><a href="/privacypolicy/">privacy policy</a> | <a href="/cookies/">cookie information</a> | <a href="/contact/">contact</a></p>
+</footer>
 </body>
 </html>

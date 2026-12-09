@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How open-source tools transform the way Unai works — UNAI</title>
+  <meta name="description" content="We have a particular love of open-source tools. They’re generally enjoyable 
+to work with, they’re built on a knowledge-sharing ethos, and our 
+developers can take everything they learn about them and go on to use that 
+expertise elsewhere.">
+  <link rel="canonical" href="https://www.unai.com/news/open-source-tools/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="UNAI">
+  <meta property="og:url" content="https://www.unai.com/news/open-source-tools/">
+  <meta property="og:title" content="How open-source tools transform the way Unai works">
+  <meta property="og:description" content="We have a particular love of open-source tools. They’re generally enjoyable 
+to work with, they’re built on a knowledge-sharing ethos, and our 
+developers can take everything they learn about them and go on to use that 
+expertise elsewhere.">
+  <meta property="og:image" content="https://www.unai.com/assets/img/open-source.jpg">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/urbanist-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="/assets/site.js" defer></script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-logo" href="/" aria-label="Unai home"><img src="/assets/img/unai-logo-white.png" alt="Unai" width="109" height="36"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="site-nav__list">
+        <li class="site-nav__folder is-active">
+          <a class="site-nav__folder-title" href="/how-we-work/">Company</a>
+          <ul class="site-nav__sub"><li><a href="/how-we-work/">How we Work</a></li><li><a href="/news-blog/">Blog</a></li><li><a href="/work-with-us/">Work with us</a></li></ul>
+        </li>
+        <li><a class="site-nav__button" href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="post">
+<header class="banner banner--image" style="background-image:url('/assets/img/open-source.jpg')">
+  <div class="banner__inner">
+    <h1 class="banner__title">How open-source tools transform the way Unai works</h1>
+    <p class="banner__meta"><time datetime="2022-03-31">March 31, 2022</time></p>
+  </div>
+</header>
+<div class="post__body">
+<p>At Unai, we’re always on the lookout for better developer tools – and we work to keep an open mind about what’s best. Just as when we’re reviewing each other’s work, the whole team gets involved.</p>
+<p>We have a particular love of open-source tools. They’re generally enjoyable to work with, they’re built on a knowledge-sharing ethos, and our developers can take everything they learn about them and go on to use that expertise elsewhere.</p>
+<p>There are two open-source tools that we’ve become particularly adept at using: Terraform and Apache Airflow. Both make development faster, easier and more robust for our clients, and mean that our developers can focus their expertise where it matters most.</p>
+<h2>Terraform – building out complex architecture at the click of a button</h2>
+<p>Terraform has a name that sounds like it’s straight from outer space and in many ways this open-source tool <em>is</em> like a mothership – a central hub that coordinates the configuration of provisioned cloud services.</p>
+<p>Terraform not only manages infrastructure across multiple cloud providers, it can also codify infrastructure and make it reproducible. This makes building complex architecture much, much easier.</p>
+<p>For example, with Terraform we can write code that determines how the website should work, how the database should be created, how they talk to one another, and how information should be deployed. Once we’ve got the core code in place, we can click a button and Terraform will communicate with the cloud provider and create all of the required services needed to run the website.</p>
+<p>That’s quite labour intensive if you just want to create this once and never again. But when you have complex architecture - say a hub that communicates with multiple accounts - writing code into Terraform means you can create multiple spokes on the wheel almost instantly. Crucially, those automatically created spokes will also be secure and compliant, and we can strengthen this even further through CICD integration.</p>
+<h2>How Terraform made a difference for us</h2>
+<p>One of our clients who deals with patient information has a very nuanced architecture. Their users access a central hub account, which in turn needs to talk to many different AWS accounts.</p>
+<p>Each account needs to be secure, accessible only to selected organisations, and it needs to expose anonymous sets of data, based on patient information, without allowing organisations access to the actual patient information.</p>
+<p>To do this, all the accounts needed a very similar infrastructure. They all needed APIs to send down the information, and a pipeline to turn the patient information into standardised, anonymous data.</p>
+<p>Configuring this manually would take far too long – and we’d be more prone to making mistakes as we tried to recreate each pipeline from memory, but using Terraform, as soon as a new account comes on board the existing infrastructure can be copied over; and because of the way the code is structured, our client’s hub can automatically talk to the new account.</p>
+<p>Because so much of the process is automated, it’s faster to get a new engineer working on the infrastructure, and it’s <em>much</em> faster for us to onboard new accounts for our client. Plus we lose none of the watertight security and compliance measures we have in place.</p>
+<h2>Apache Airflow – problem solving with ease</h2>
+<p>Apache Airflow is an ETL (extract, transform, load) platform that enables us to coordinate tasks and programmatically manage workflows.</p>
+<p>It’s an excellent solution when there’s a complex series of tasks that need to happen in a particular order, or each step is convoluted, or when data needs to fan out to several destinations.</p>
+<p>There are a number of ETL tools that work in a similar way but we’ve found that Airflow goes further than the others. It’s resilient and, when a task fails, it will automatically retry until it’s either succeeded or until it’s failed enough times to tell you exactly what’s gone wrong.</p>
+<p>Airflow enables us to see where a problem is in the ETL process and pinpoint the code that’s causing the issue. Normally we’d be forced to figure it all out ourselves but Airflow bakes its own problem solving into the software.</p>
+<p>This is a huge upgrade for us and our clients who need to move data into a database on a regular basis.</p>
+<h2>How Apache Airflow made a difference for us</h2>
+<p>For one of our financial services clients, this has proven to be highly effective. On an hourly basis, we move data from a third party API into our client’s data warehouse, supplementing the data with credit scoring and other attributes. Because the transfer is so regular, there are many opportunities for bugs and problems to arise.</p>
+<p>With most ETL tools, this would result in an ever-throbbing headache. Every time things we didn’t recognise came down the pipeline, or every time data wasn’t in the right format, our developers would be feeling the strain.</p>
+<p>Airflow, meanwhile, shakes out the tablecloth and lets the problems tumble directly into our developers hands. They can fix the issues quickly and simply, which keeps both our developers and our clients in a good mood.</p>
+<h2>Finding the next tool for Unai</h2>
+<p>The sharing of expertise is a big deal at Unai and we have a lot of respect for the work that other developer communities put into creating open-source software like Terraform and Apache Airflow for everyone to use.</p>
+<p>Right now, we have a technology radar full of the research that our developers have undertaken, analysing the reams of software out there for the next addition to the Unai toolkit. Anything that makes us work smarter is a welcome aboard.</p>
+<p>That’s not to say technology is the centre of everything at Unai - In fact, we believe <a href="/news/why-relationships-should-be-at-the-heart-of-data-science/">relationships should be at the heart of data science</a>. Collaboration, creativity, and a desire to keep innovating internally keeps us at the forefront of our field.</p>
+<p>But software tools make our work easier and more efficient - and since our developers’ time and expertise is precious, we want them to be putting their ingenuity where it counts.</p>
+<p>To learn more about how Unai works, pull back the curtain to see <a href="/news/hackathon/">the extraordinary results of the first Unai hackathon</a>, or <a href="/contact/">drop us a line</a>.</p>
+
+</div>
+<nav class="post-nav" aria-label="More posts"><span></span><a class="post-nav__older" href="/news/hackathon/"><span>Older Post</span>Meet the Unai hackathon winners: Automators of intensive care</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <p class="site-footer__line">Unai Limited, Bristol, UK <span aria-hidden="true">&middot;</span> <a href="mailto:james.baldwin@unai.com">james.baldwin@unai.com</a></p>
+  <a class="site-footer__logo" href="/"><img src="/assets/img/unai-logo-white.png" alt="Unai" width="145" height="48" loading="lazy"></a>
+  <p class="site-footer__links"><a href="/privacypolicy/">privacy policy</a> | <a href="/cookies/">cookie information</a> | <a href="/contact/">contact</a></p>
+</footer>
+</body>
+</html>
