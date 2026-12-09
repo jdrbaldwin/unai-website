@@ -66,6 +66,7 @@ def footer():
   <p class="site-footer__line">Unai Limited, UK <span aria-hidden="true">&middot;</span> <a href="mailto:{EMAIL}">{EMAIL}</a></p>
   <a class="site-footer__logo" href="/"><img src="/assets/img/unai-logo-white.png" alt="Unai" width="145" height="48" loading="lazy"></a>
   <p class="site-footer__links"><a href="/privacypolicy/">privacy policy</a> | <a href="/cookies/">cookie information</a> | <a href="/contact/">contact</a></p>
+  <p class="site-footer__legal">Unai Ltd is registered in England and Wales, company number 07383400.<br>Registered office: 4 Parkside Court, Greenhough Road, Lichfield, Staffordshire, WS13 7FE.</p>
 </footer>"""
 
 

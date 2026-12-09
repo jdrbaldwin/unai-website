@@ -251,4 +251,5 @@ strong { font-weight: 600; }
 .site-footer__logo img { width: 145px; }
 .site-footer__links { color: var(--on-ink-muted); font-size: 0.9rem; margin: 0; }
 .site-footer__links a { color: var(--on-ink-muted); }
+.site-footer__legal { color: var(--on-ink-muted); font-size: 0.8rem; line-height: 1.6; margin: 1.5rem auto 0; max-width: 40rem; }
 .site-footer a:hover { color: var(--on-ink); }

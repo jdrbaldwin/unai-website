@@ -65,7 +65,8 @@ GitHub Pages publishes the `main` branch root; `CNAME` keeps the custom domain a
 
 ## Open points
 
-- UK company websites must show the registered name, registered number, place of registration and
-  registered office address. The old footer only said "Unai Limited, Bristol, UK".
+- Done 9 Dec 2026: the footer now carries the company disclosure UK company websites need (registered
+  name, number, place of registration, registered office), taken from the Companies House register for
+  UNAI LTD, 07383400 (formerly Elucidata Ltd). If the registered office moves, update `source/build.py`.
 - The photographs are the ones the old site used. None look like Squarespace's built-in Getty images
   (whose licence covers Squarespace sites only), but their licences were not re-checked.
