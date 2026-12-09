@@ -37,6 +37,7 @@ Suite, Company, Privacy policy, and 11 blog posts. Squarespace deletes content 3
 - **Press page**: removed (named Henry Dunn, linked a Dropbox press kit). `/press-contact/` redirects to Contact.
 - **Forms**: no contact form or newsletter sign-up (GitHub Pages cannot receive forms); Contact shows the email address.
 - **Crown Commercial Service Supplier badge**: removed from the footer (no longer current).
+- **Location**: "Unai Limited, Bristol, UK" → "Unai Limited, UK" in the footer and on Contact (9 Dec 2026, after publication).
 
 ## Other changes from the original
 
